@@ -1,0 +1,17 @@
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.Form1.resources
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.csproj.GenerateResource.cache
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.GeneratedMSBuildEditorConfig.editorconfig
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.AssemblyInfoInputs.cache
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.AssemblyInfo.cs
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.csproj.CoreCompileInputs.cache
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.sourcelink.json
+C:\BelajarCS\BelajarCS\bin\Debug\net8.0-windows\BelajarCS.exe
+C:\BelajarCS\BelajarCS\bin\Debug\net8.0-windows\BelajarCS.deps.json
+C:\BelajarCS\BelajarCS\bin\Debug\net8.0-windows\BelajarCS.runtimeconfig.json
+C:\BelajarCS\BelajarCS\bin\Debug\net8.0-windows\BelajarCS.dll
+C:\BelajarCS\BelajarCS\bin\Debug\net8.0-windows\BelajarCS.pdb
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.dll
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\refint\BelajarCS.dll
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.pdb
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\BelajarCS.genruntimeconfig.cache
+C:\BelajarCS\BelajarCS\obj\Debug\net8.0-windows\ref\BelajarCS.dll

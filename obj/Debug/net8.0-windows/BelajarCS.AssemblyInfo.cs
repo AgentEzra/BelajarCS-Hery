@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BelajarCS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1068f88b000c964fafca4a9568b17042ab0ae673")]
 [assembly: System.Reflection.AssemblyProductAttribute("BelajarCS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BelajarCS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
